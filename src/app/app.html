@@ -1,0 +1,63 @@
+<div class="navbar">
+  <div class="logo">🚌 redBus</div>
+
+  <div class="menu">
+    <span>Buses</span>
+    <span>Trains</span>
+    <span>Flights</span>
+    <span>Hotels</span>
+    <span>Help</span>
+  </div>
+</div>
+
+<div class="hero">
+  <h1>Bus Booking System</h1>
+
+  <div class="search-box">
+    <input type="text" placeholder="From Location" [(ngModel)]="from">
+    <input type="text" placeholder="To Location" [(ngModel)]="to">
+    <input type="date" [(ngModel)]="journeyDate">
+
+    <button class="search-btn">
+      SEARCH BUSES
+    </button>
+  </div>
+</div>
+
+<div class="bus-card">
+
+  <h2>🚌 Parveen Travels</h2>
+
+  <p>📍 Chennai → Madurai</p>
+  <p>💰 Price: ₹850</p>
+
+  <h3>Select Seat</h3>
+
+  <div class="seat-layout">
+
+    <button class="seat" (click)="selectSeat('A1')">A1</button>
+    <button class="seat" (click)="selectSeat('A2')">A2</button>
+    <button class="seat" (click)="selectSeat('B1')">B1</button>
+    <button class="seat" (click)="selectSeat('B2')">B2</button>
+
+    <button class="seat" (click)="selectSeat('A3')">A3</button>
+    <button class="seat" (click)="selectSeat('A4')">A4</button>
+    <button class="seat" (click)="selectSeat('B3')">B3</button>
+    <button class="seat" (click)="selectSeat('B4')">B4</button>
+
+  </div>
+
+  <h3>Selected Seat: {{ selectedSeat }}</h3>
+
+  <input
+    type="text"
+    placeholder="Passenger Name"
+    [(ngModel)]="passengerName">
+
+  <br><br>
+
+  <button class="book-btn" (click)="bookTicket()">
+    🎫 Book Ticket
+  </button>
+
+</div>

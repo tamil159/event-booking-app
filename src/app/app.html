@@ -1,63 +1,118 @@
-<div class="navbar">
-  <div class="logo">🚌 redBus</div>
+<div class="container">
 
-  <div class="menu">
-    <span>Buses</span>
-    <span>Trains</span>
-    <span>Flights</span>
-    <span>Hotels</span>
-    <span>Help</span>
+  <h1>Loan Application Form</h1>
+
+  <div class="form-grid">
+
+    <div class="left-panel">
+
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter Full Name">
+
+      <div class="row">
+
+        <div>
+          <label>Date of Birth</label>
+          <input type="date">
+        </div>
+
+        <div>
+          <label>Email</label>
+          <input type="email" placeholder="Email">
+        </div>
+
+        <div>
+          <label>Phone Number</label>
+          <input type="text" placeholder="Phone Number">
+        </div>
+
+      </div>
+
+      <label>Address</label>
+      <textarea rows="3"></textarea>
+
+      <div class="row">
+
+        <div>
+          <label>City</label>
+          <input type="text">
+        </div>
+
+        <div>
+          <label>State</label>
+          <input type="text">
+        </div>
+
+        <div>
+          <label>ZIP Code</label>
+          <input type="text">
+        </div>
+
+      </div>
+
+      <div class="row">
+
+        <div>
+          <label>Annual Income</label>
+          <input type="number">
+        </div>
+
+        <div>
+          <label>Employment Status</label>
+          <select>
+            <option>Employed</option>
+            <option>Self Employed</option>
+            <option>Business</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Credit Score</label>
+          <input type="number">
+        </div>
+
+      </div>
+
+      <label>Assets</label>
+      <textarea rows="3"></textarea>
+
+      <button class="submit-btn" (click)="submitApplication()">
+        Submit Application
+      </button>
+
+    </div>
+
+    <div class="right-panel">
+
+      <h2>Current Loans</h2>
+
+      <div class="loan-row">
+        <input type="text" placeholder="Bank Name">
+        <input type="number" placeholder="Loan Amount">
+        <input type="number" placeholder="EMI">
+      </div>
+
+      <button class="add-btn">
+        Add Another Loan
+      </button>
+
+      <table>
+
+        <tr>
+          <th>Sr No</th>
+          <th>Bank Name</th>
+          <th>Loan Amount</th>
+          <th>EMI</th>
+        </tr>
+
+        <tr>
+          <td colspan="4">No Loans Added Yet</td>
+        </tr>
+
+      </table>
+
+    </div>
+
   </div>
-</div>
-
-<div class="hero">
-  <h1>Bus Booking System</h1>
-
-  <div class="search-box">
-    <input type="text" placeholder="From Location" [(ngModel)]="from">
-    <input type="text" placeholder="To Location" [(ngModel)]="to">
-    <input type="date" [(ngModel)]="journeyDate">
-
-    <button class="search-btn">
-      SEARCH BUSES
-    </button>
-  </div>
-</div>
-
-<div class="bus-card">
-
-  <h2>🚌 Parveen Travels</h2>
-
-  <p>📍 Chennai → Madurai</p>
-  <p>💰 Price: ₹850</p>
-
-  <h3>Select Seat</h3>
-
-  <div class="seat-layout">
-
-    <button class="seat" (click)="selectSeat('A1')">A1</button>
-    <button class="seat" (click)="selectSeat('A2')">A2</button>
-    <button class="seat" (click)="selectSeat('B1')">B1</button>
-    <button class="seat" (click)="selectSeat('B2')">B2</button>
-
-    <button class="seat" (click)="selectSeat('A3')">A3</button>
-    <button class="seat" (click)="selectSeat('A4')">A4</button>
-    <button class="seat" (click)="selectSeat('B3')">B3</button>
-    <button class="seat" (click)="selectSeat('B4')">B4</button>
-
-  </div>
-
-  <h3>Selected Seat: {{ selectedSeat }}</h3>
-
-  <input
-    type="text"
-    placeholder="Passenger Name"
-    [(ngModel)]="passengerName">
-
-  <br><br>
-
-  <button class="book-btn" (click)="bookTicket()">
-    🎫 Book Ticket
-  </button>
 
 </div>

@@ -1,0 +1,19 @@
+<div class="booking-page">
+
+  <h1>🎫 Book Your Ticket</h1>
+
+  <input
+  type="text"
+  placeholder="Enter Your Name"
+  [(ngModel)]="name">
+
+  <input
+  type="number"
+  placeholder="No Of Tickets"
+  [(ngModel)]="tickets">
+
+  <button (click)="bookTicket()">
+    Confirm Booking
+  </button>
+
+</div>

@@ -1,0 +1,68 @@
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:#111827;
+  color:white;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+.hero{
+  height:80vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(
+    rgba(0,0,0,.6),
+    rgba(0,0,0,.6)
+  ),
+  url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f');
+  background-size:cover;
+  background-position:center;
+}
+
+.overlay{
+  text-align:center;
+  color:white;
+}
+
+.overlay h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.overlay p{
+  font-size:22px;
+  margin-bottom:25px;
+}
+
+.overlay button{
+  padding:15px 30px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:18px;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:50px;
+  flex-wrap:wrap;
+}
+
+.card{
+  width:280px;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 0 15px rgba(0,0,0,.2);
+  text-align:center;
+  background:white;
+}
